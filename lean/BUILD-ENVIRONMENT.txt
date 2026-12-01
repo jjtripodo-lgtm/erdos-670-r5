@@ -1,0 +1,14 @@
+Linux x86_64
+Lean (version 4.31.0-rc1, x86_64-unknown-linux-gnu, commit fd009949156901e6cf15b6d9bf1122294b8e697a, Release)
+Lake version 5.0.0-src+fd00994 (Lean version 4.31.0-rc1)
+Mathlib 0ed37c9258f123a2c76a2175596f75c2bd50f941
+Lean release archive SHA-256 independently matched the official release asset digest.
+plausible 9196a81145e1e291a1469288e77392b0e1b9a493
+LeanSearchClient c5d5b8fe6e5158def25cd28eb94e4141ad97c843
+importGraph 6db47de43aa7f516708053ae2fdadd29dd9baaaa
+proofwidgets 85bb7e7637e84a7d9803be7d954579fdae42c64b
+aesop fafca80479ff95e041d84373dda7122adf1295f2
+Qq 8d33324ee877e9735d2829bc6f1f439e60cf98b1
+batteries 708b057842c4cd0845fba132bd94b08493f6fc42
+Cli 48bdcff4c5fa27e09028f9f330e59baa0d4640cf
+Mathlib official Azure cache, 3637 downloaded and decompressed artifacts (51 direct imports and their transitive closure).

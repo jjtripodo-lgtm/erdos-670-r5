@@ -1,0 +1,5 @@
+PASS: genuine 14-declaration axiom log accepted.
+PASS: sorryAx mutant rejected.
+PASS: unapproved mutant rejected.
+PASS: missing mutant rejected.
+PASS: duplicate mutant rejected.

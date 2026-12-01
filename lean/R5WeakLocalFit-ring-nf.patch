@@ -1,0 +1,14 @@
+--- a/R5WeakLocalFit.lean
++++ b/R5WeakLocalFit.lean
+@@ -22,9 +22,9 @@
+   have C (p q:ℝ) (hp:|p|≤1000000*m^2) (hq:|q|≤1000000*m^2) : |p-q|≤2000000*m^2 := by linarith [abs_sub p q]
+   constructor
+   · convert! C _ _ yY xY using 1
+-    rw [←hxy];ring
++    rw [←hxy]; ring_nf
+   · convert! C _ _ yZ xZ using 1
+-    rw [←hxy];ring
++    rw [←hxy]; ring_nf
+ 
+ theorem weak_native_fit {α k M m T t u d x y r:ℝ} (B:ScaleBudget α k M m T)
+     (hd:T≤d) (hdu:d/M∈Icc (0:ℝ) (1/2)) (ht:u-t=d/M)

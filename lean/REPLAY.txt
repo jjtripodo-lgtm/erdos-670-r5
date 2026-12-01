@@ -1,0 +1,87 @@
+Lean (version 4.31.0-rc1, x86_64-unknown-linux-gnu, commit fd009949156901e6cf15b6d9bf1122294b8e697a, Release)
+PASS: preserved source blob identities
+checking DiameterConstruction/Singer
+checking R5RankRegister
+checking R5CappedTranslation
+checking R5DifferenceSetClipping
+checking R5ClippedRows
+checking R5SingerSource
+checking R5ElementaryDiscrepancy
+checking R5WeakRankError
+checking R5WeakSurvivors
+checking R5SourcePackage
+checking R5CappedSelection
+checking R5ActualSelection
+checking R5ExponentialGeometry
+checking R5MetricTransfer
+checking R5ChartConcave
+checking R5TrigTaylor
+checking R5ChartMass
+checking R5NativeBands
+checking R5ChartPartition
+checking R5GridCounts
+checking R5Retention
+checking R5FullLabelSource
+checking R5ChartTaylor
+checking R5PerturbedWarp
+checking R5WarpBounds
+checking R5WarpInverse
+checking R5PhysicalChartJet
+checking R5WeakNormalJet
+checking R5CrossHalfSquare
+checking R5LocalProfile
+checking R5CrossProfile
+checking R5ScaleBudget
+checking R5LocalErrorAlgebra
+checking R5PhysicalCross
+checking R5WeakLocalFit
+checking R5StrongLocalFit
+checking R5LabelOrder
+checking R5SortedChart
+checking R5PhysicalRows
+checking R5ActualRegister
+checking R5RegisterKeys
+checking R5OccupiedProfiles
+checking R5OriginalEdges
+checking R5PrimePowerGeometry
+checking R5FCSourceTie
+checking PrimeNumberTheoremAnd/Mathlib/Algebra/Notation/Support
+checking PrimeNumberTheoremAnd/Mathlib/Analysis/Asymptotics/Asymptotics
+checking PrimeNumberTheoremAnd/Sobolev
+checking PrimeNumberTheoremAnd/SmoothExistence
+checking PrimeNumberTheoremAnd/Fourier
+checking PrimeNumberTheoremAnd/Wiener
+checking R5PrimePowerWindows
+checking R5AllCardinalities
+checking R5NativeSlack
+checking R5NativePointBounds
+checking R5UniformGrid
+checking R5CloudTransfer
+checking R5LatticeWitness
+checking R5IntegerCertificate
+checking R5IntegerReadback
+checking R5SortedVerifier
+checking R5AnyDimensionGrid
+checking R5FixedGridEquivalence
+checking R5GridAudit
+'Erdos670.R5Clipped.normalized_native_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.all_native_point_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.radical_gap_iff_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.round_index_cloud' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.r5_eventually_grid_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.r5_eventually_grid_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.r5_eventually_integer_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.exact_integer_grid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.sorted_grid_chain_iff_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.individual_of_unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.finite_lattice_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.fixed_dimension_fc_negative_iff_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking R5PublicStatement
+'Erdos670.R5Clipped.r5_public_grid_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos670.R5Clipped.r5_public_grid_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+14/14 axiom audits within propext, Classical.choice, Quot.sound.
+PASS: fixed denominator 10^6, diameter ≤.85369 n² and all strict gaps; denominator 27 gives .996 n². Finite arbitrary-dimension transfer and integer readback; public statement projections. No explicit all-n onset.
+
+real	30m3.886s
+user	10m0.250s
+sys	9m34.519s
