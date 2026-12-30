@@ -9,6 +9,17 @@ Lean 4 companion for the two fixed-grid bounds in the paper. Both theorems apply
 
 See `R5PublicStatement.lean`. These theorems return an actual finite subset of Euclidean five-space with cardinality `n`, the stated diameter and mesh, and every nonzero distance greater than one. The integer-certificate endpoint is `r5_eventually_integer_certificate`. The paper's improved real-coordinate coefficient `0.85182` uses a separate written proof with seed A. The formalized seed B yields the two bounds above.
 
+## Standard Lake build (for automated indexers)
+
+The repository checkout also provides a conventional Lake library targeting all 65 original proof modules, with the same pinned compiler and Mathlib revision/transitive dependencies as the script replay. From `lean/`, run:
+
+```bash
+lake exe cache get
+lake build
+```
+
+This builds the unchanged sources, including both public statements, with trust level zero and warnings as errors. The explicit `verify.sh` replay below remains the authoritative original release workflow for checking the complete 14-declaration axiom report and source identities, alongside the integer checker. The archived standalone ZIP remains the original release; the Lake interface is additive to this checkout.
+
 ## Rebuild
 
 Use Git, Bash, Python 3, and Lean/Lake `v4.31.0-rc1`. With Elan, run `elan toolchain install leanprover/lean4:v4.31.0-rc1` and `export ELAN_TOOLCHAIN=leanprover/lean4:v4.31.0-rc1` in the shell used for the build. Alternatively, put the exact release's `bin` directory first on `PATH`. This keeps the compiler pinned when the verifier moves into its temporary directory. Check that `lean --version` reports compiler commit `fd009949156901e6cf15b6d9bf1122294b8e697a`. The official Linux x86-64 Lean archive used in the replay has SHA-256 `055f1780f20f9774bbe270d5d4cf7561fb26ee6734c0917ba6cfb867e33cb99e`.
